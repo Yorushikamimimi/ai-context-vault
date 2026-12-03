@@ -19,4 +19,5 @@ The conversation that heard the idea adds one row when it closes out:
 
 - The first time each week the owner talks to the coordinating session, if the last review is more than seven days old and rows are waiting, ask once: "There are N items in the backlog; want to go through them?" If the owner says "later", do not ask again that week. No scheduled jobs or unprompted messages.
 - For each row ask only: continue, drop, or defer. Drop deletes the row without explanation. Continue moves it to the right project or area and starts from its "why" and "first step". Defer adds one; at two, suggest dropping it next time.
+- In the same review, if a project took a lot of effort and has just reached a natural pause, ask whether to delegate a third-person human-and-AI collaboration retrospective written from the conversations and commit history. Only do it if the owner agrees.
 - Update the last-review date and add one line to a review record.

@@ -9,6 +9,9 @@ The front card is sent to the executor; the back card stays with the project or 
 Provide this block to the delegated AI.
 
 ```text
+{{ID}} | {{TASK_NAME}}
+First rename this conversation to "{{ID}}-{{SHORT_NAME}}". If your tool cannot rename conversations, say "cannot rename" in your first reply and continue.
+
 You are assigned a delegated task. Do only what is specified below. If you encounter issues outside this scope, report them—do not fix them.
 
 [Task]
@@ -55,6 +58,22 @@ A web model asked to attach the original quote for every item may skip opening p
 - **Quote self-check table**: at the end, list every quoted sentence as: item | first few words | URL | opened / quoted via.
 
 Keep one card to about five or six items and split larger ones; prefer an executor mode that can really browse. On the back card, acceptance means spot-checking a few lines from the table; "from memory" conclusions are phrased as "generally believed" or left out; only mismatched quotes are sent back, by item.
+
+Also add to research cards:
+
+- **Step outside the project**: a fixed short section, one to three lines each: how is this usually done | is there an existing tool or method | any counter-examples | is the premise itself right | what else would the conclusion affect.
+- **List what was not used**: sources searched but not used, and points not found, one line each, so it shows whether the search stopped after one round.
+- **Source floor**: each conclusion needs at least two kinds of source (official docs, real cases, community discussion); with only one kind, mark it "single-source".
+- **Stop line**: from the second search round on, note each round: confirmed facts | biggest gap | what the next search should add. If the next search would only rephrase and cannot close a gap, stop (if a key conclusion is still single-source, switch source type). Do not pad search counts; say in one line why you stopped.
+- **Video or visual material**: return a shot-by-shot table (shot size | composition | camera move | colour | pacing | cut points | why it works), plus which traits of the style stay fixed and which can vary.
+
+Reviewer rules for research reports (whoever accepts the card):
+
+- **Form before content**: if the step-outside section, the not-used list, or the quote self-check table is missing or perfunctory ("none", "searched thoroughly"), return it before reading further.
+- **Spot-check by hand**: open at least three quoted URLs (or 20%, whichever is more) and record which ones matched. Single-source conclusions are leads, not decisions.
+- **Looking good is not being right**: judge coverage, verifiability, hard errors, new information, and direct usefulness, not length.
+- **Cross-model critique** for important research: another model or a fresh session only lists problems and does not rewrite; the reviewer rules each point valid or not, with a reason.
+- **Verdict**: pass, return (naming the items and why), or park (one-line reason), with the spot-check scope. Review the same report at most twice; remaining disagreement goes to the owner.
 
 ## Back: controller acceptance card
 

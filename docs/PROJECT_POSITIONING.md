@@ -34,6 +34,10 @@ The template makes six decisions visible instead of leaving them in an agent's m
 - Several AI tools working on the same vault, where source documents are stronger than any one tool's chat history
 - Personal workflow templates that must remain private by default
 
+## Maintenance status — 2026-12-03
+
+Fifth batch sync of six generic rules, rewritten without private paths, names, or tool-specific settings. `COLLABORATION.md` gains conversation naming for handed-off prompts, evidence-first editing and short plans for ambiguous tasks, external results over self-reflection with real test assertions, clean-context independent review, a headless-browser boundary, and direct-or-mirror large downloads. The delegation card gets a naming header plus extra research requirements and reviewer rules; the idea backlog's weekly review can offer a human-and-AI collaboration retrospective.
+
 ## Maintenance status — 2026-11-26
 
 Fourth batch sync of twelve generic rules from the maintainer's private vault, rewritten without private paths, names, or tool-specific settings. New `advanced/session-commands.md` covers the six-field resume point and the brief, compress, handoff, close-out, resume, and health-check commands. `COLLABORATION.md` gains plain-word risk explanations, plain task and progress reports, waiting quietly on dispatched work, a new Planning section (big-project kickoff, checking upstream data before new features, automation that does not wait), and under Evidence: bold progress on settled work, objections on every recommendation, looking for existing solutions first, ask-or-delegate, the coordinator's default role, and agent-runnable verification; "Keeping records short" gains a length limit for current-progress documents. `close-out-and-commits.md` gains "authorization is not relayed"; `delegation-task-card.md` gains research-task source rules; `quick-capture-agent.md` now describes image content, not only its text. Validation covers a text scan, relative links, and Git diff; actual adoption by any tool is unverified.
