@@ -34,6 +34,10 @@ The template makes six decisions visible instead of leaving them in an agent's m
 - Several AI tools working on the same vault, where source documents are stronger than any one tool's chat history
 - Personal workflow templates that must remain private by default
 
+## Maintenance status — 2026-12-17
+
+Sixth batch sync of three generic rules, rewritten without private paths, names, or tool-specific settings. `advanced/session-commands.md`: close-out now explicitly writes the resume point, refreshes progress, and commits and pushes, with the owner's word counting as authorization for that one commit and push; handoff is defined as close-out plus a continuation prompt; resume works from any conversation or tool, not only between two tools. `COLLABORATION.md` Verification gains closing isolated browser workspaces right after use and listing them before close-out. `advanced/idea-backlog.md` weekly review gains an optional refresh of two private owner documents (collaboration habits and aesthetic preferences), shipping the method only. Validation covers a text scan, relative links, and Git diff; actual adoption by any tool is unverified.
+
 ## Maintenance status — 2026-12-03
 
 Fifth batch sync of six generic rules, rewritten without private paths, names, or tool-specific settings. `COLLABORATION.md` gains conversation naming for handed-off prompts, evidence-first editing and short plans for ambiguous tasks, external results over self-reflection with real test assertions, clean-context independent review, a headless-browser boundary, and direct-or-mirror large downloads. The delegation card gets a naming header plus extra research requirements and reviewer rules; the idea backlog's weekly review can offer a human-and-AI collaboration retrospective.

@@ -16,7 +16,7 @@ Use this when long-running conversations edit the vault often and uncommitted ch
 
 ## Standing authorization (owner's choice)
 
-Commit and push are normally separate authorizations (see `../COLLABORATION.md`). An owner may grant a standing authorization for close-out commits and pushes to the vault repository only. Write that grant down here with its date and scope; it does not cover other repositories, deployment, or publication.
+Commit and push are normally separate authorizations (see `../COLLABORATION.md`). The owner saying "close-out" or "handoff" counts as authorization for that one close-out's commit and push (see `session-commands.md`); outside close-out, each commit and push still needs its own go-ahead. An owner may grant a standing authorization for close-out commits and pushes to the vault repository only. Write that grant down here with its date and scope; it does not cover other repositories, deployment, or publication.
 
 ## Reporting
 

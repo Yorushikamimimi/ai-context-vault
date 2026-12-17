@@ -48,6 +48,7 @@ Shared working rules for every AI tool that uses this vault. Agent entry files (
 - Tests that open visible windows or take focus (desktop GUIs, automation that launches a visible browser) are not run repeatedly while work is in progress. Prefer background or headless runs. Tests that need a real window, and screenshots, run once at the end, after asking the user about timing, or are handed to the user to run.
 - A browser tool that works in its own isolated workspace without taking over the user's screen does not count as a pop-up test.
 - Headless browsers (including automation libraries driving one) are only for checks that do not need to look at the screen: DOM, endpoints, tests. Visual work (WebGL, canvas, animation, screenshots) goes through the isolated browser tool; if it is unavailable, leave it for the user's final look. Do not add software-rendering flags or large virtual-time budgets, which can pin every CPU core.
+- Close isolated browser workspaces as soon as a mock-up, test, or render script is done with them; before opening a renamed one, close the old one. Scripts must not silently swallow errors from the close call. After each script run and before close-out, list the open workspaces and keep only the ones the user still needs to look at.
 - This applies to every executor, including delegated ones: write it into delegation prompts. The exception is when the user has said pop-ups are fine.
 
 ## Projects and repositories
